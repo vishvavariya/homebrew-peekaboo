@@ -1,6 +1,6 @@
 cask "peekaboo" do
-  version "0.1.28"
-  sha256 "2fd40ca3a00994271ac889a9873239c7bdac700ee6324216a650dfd68aededc5"
+  version "0.1.29"
+  sha256 "312b427504fe3f8040c4588b75c7e8e7262b8f8559e13eb9a921aad04385352a"
 
   url "https://github.com/vishvavariya/peekaboo-releases/releases/download/v#{version}/Peekaboo-#{version}.zip"
   name "Peekaboo"
